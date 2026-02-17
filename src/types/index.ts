@@ -4,6 +4,7 @@ export interface GeneratedWord {
   length: number;
   createdAt: Date;
   userId?: string;
+  isFavorite?: boolean;
 }
 
 export interface GenerationSettings {
